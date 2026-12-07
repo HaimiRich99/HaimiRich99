@@ -6,10 +6,10 @@
 |---|---|
 | **Task** | Turning messy data into something a person can act on |
 | **Current deployment** | Building LLM agents and RAG pipelines for enterprise clients at Accenture |
-| **Pretraining** | MSc in Data Science for Intelligent Systems, University of Naples Federico II |
+| **Pretraining** | BSc in Physics and MSc in Data Science for Intelligent Systems, University of Naples Federico II |
 | **Fine-tuning** | Azure AI certification · Llama Impact hackathon · a poster in the ACM Digital Library |
 | **Context window** | Long enough to read a medieval archive. Short enough to need a good README |
-| **Endpoint** | [haimirich99.github.io](https://haimirich99.github.io) · [LinkedIn](https://www.linkedin.com/in/enricosan) · enrico.santoro.n2@gmail.com |
+| **Endpoint** | [haimirich99.github.io](https://haimirich99.github.io) · [LinkedIn](https://www.linkedin.com/in/enricosan) |
 
 ### Evaluation
 

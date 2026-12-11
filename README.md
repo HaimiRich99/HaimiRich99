@@ -1,6 +1,6 @@
 ## Model card: `enrico-santoro`
 
-> An AI engineer fine-tuned on an unusual mix of data: medieval council records, Italian sonnets, MRI scans, neutrinos and football transfer histories.
+> An AI engineer fine-tuned on an unusual mix of data: literary magazines, Italian sonnets, MRI scans, neutrinos and football transfer histories.
 
 | | |
 |---|---|
@@ -8,14 +8,14 @@
 | **Current deployment** | Building LLM agents and RAG pipelines for enterprise clients at Accenture |
 | **Pretraining** | BSc in Physics and MSc in Data Science for Intelligent Systems, University of Naples Federico II |
 | **Fine-tuning** | Azure AI certification · Llama Impact hackathon · a poster in the ACM Digital Library |
-| **Context window** | Long enough to read a medieval archive. Short enough to need a good README |
+| **Context window** | Long enough to read 222 literary magazines every morning. Short enough to need a good README |
 | **Endpoint** | [haimirich99.github.io](https://haimirich99.github.io) · [LinkedIn](https://www.linkedin.com/in/enricosan) |
 
 ### Evaluation
 
 Selected outputs, scored by the people who used them.
 
-- **[Pisa, governo e società](https://github.com/HaimiRich99/pisa-analisi-governo)** ([live](https://haimirich99.github.io/pisa-analisi-governo/)): who governed Pisa between 1339 and 1402? Search and network analysis over 10,000+ records of 4,500 people, built with a historian. *TypeScript, React, Python.*
+- **[Atlante delle riviste](https://github.com/HaimiRich99/atlante-riviste)** ([live](https://haimirich99.github.io/atlante-riviste/)): where are Italy's online literary magazines, what do they publish, and which are still alive? A hand-curated catalogue of 222 magazines, rechecked every morning by a GitHub Action that reads their WordPress, Substack and RSS feeds to find the latest issue and articles. No server, no database. *Python, GitHub Actions, JavaScript.*
 - **[LangGraph Ticket Classifier](https://github.com/HaimiRich99/LangGraph_Ticket_Classifier)**: an agent that triages support tickets, judging category and urgency in parallel and flagging the doubtful ones for review. *LangGraph, Groq, Pydantic.*
 - **[BullyBuster](https://github.com/HaimiRich99/BullyingMonitoringUI)** ([live](https://haimirich99.github.io/BullyingMonitoringUI/), [ACM](https://dl.acm.org/doi/10.1145/3701268.3701289)): helps school psychologists see which students may be at risk, using clustering on questionnaires and reports written by an LLM in plain language. *Explainable AI, LLaMa.*
 - **[Neutrini](https://github.com/HaimiRich99/Neutrini)**: my degree dissertation, estimating how many neutrinos of each flavour interact in the SND@LHC detector at CERN. *Python, uproot.*
